@@ -2,11 +2,10 @@
 Let's Start...
 # TEAM
 
-<div style="display:flex; justify-content: center;">
-![image](https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/cfde1d3d-eb97-45bc-be5c-5d35e67b64ee)
-![rian1](https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/0c9a39b7-65f2-4733-800d-bb77c18b450f)
+![image](https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/c4127dee-da30-4b65-b18f-88ffa99e9b76)
 
-</div>
+![rian1](https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/4049096a-72d4-4c80-848c-4a9dc6792cf5)
+
 
 
 
