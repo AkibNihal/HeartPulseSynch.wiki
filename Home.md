@@ -32,7 +32,8 @@
 
 # Important Link
 
-<li><a href="https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/120562e2-1544-4b77-8f7a-9ac7895d7bc3">UML</a></li>
+
+<li><a href="https://github.com/AkibNihal/HeartPulseSynch/assets/79849459/4fbec7ec-3c61-4779-93d2-5cc43e411dfb">UML</a></li>
 <li><a href="https://github.com/users/AkibNihal/projects/1/views/1">Task Board</a></li>
 <li><a href="https://github.com/AkibNihal/HeartPulseSynch/tree/master/JavaDoc">Javadoc</a></li>
 
