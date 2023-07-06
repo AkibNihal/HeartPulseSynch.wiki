@@ -1,12 +1,33 @@
-#  Welcome to the HeartPulseSynch wiki!# 
-Let's Start...
-# TEAM
-
-
-
-<div style="display:flex; justify-content: center;">
-  <img src="https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/c4127dee-da30-4b65-b18f-88ffa99e9b76" alt="Screenshot 1" width="400"/>
-  <img src="https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/4049096a-72d4-4c80-848c-4a9dc6792cf5" alt="Screenshot 2" width="400"/>
-</div>
+#  Welcome to the HeartPulseSynch wiki!
+### Let's Start...
+# TEAM MEMBERS
+<table role="table">
+   <tbody>
+   <tr>
+   <td> <img src="https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/c4127dee-da30-4b65-b18f-88ffa99e9b76" alt="Screenshot 1" width="400"/> </td>
+   <td><img src="https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/4049096a-72d4-4c80-848c-4a9dc6792cf5" alt="Screenshot 2" width="400"/></td>
+   </tr>
+   <tr>
+   <td><strong>Irhamul Islam</strong></td>
+   <td><strong>Imtiag Hossin Joy</strong></td>
+   </tr>
+   <tr>
+  <td>
+  <strong>Roll</strong> : <strong>1907093</strong>
+   </td>
+   <td>
+   <strong>Roll</strong> : <strong>1907092</strong>
+   </td>
+  </tr>
+   <tr>
+   <td>
+   <strong>Github Profile</strong> : <a href="https://github.com/Irham1907093">Irham</a>
+   </td>
+   <td>
+   <strong>Github Profile</strong> : <a href="https://github.com/joy07092">Joy</a>
+   </td>
+   </tr>
+   </tbody>
+   </table>
 
 
