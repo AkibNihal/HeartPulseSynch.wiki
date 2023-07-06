@@ -8,23 +8,23 @@
    <td><img src="https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/4049096a-72d4-4c80-848c-4a9dc6792cf5" alt="Screenshot 2" width="400"/></td>
    </tr>
    <tr>
-   <td><strong>Irhamul Islam</strong></td>
-   <td><strong>Imtiag Hossin Joy</strong></td>
+   <td><strong>Akib Mahmud Nihal</strong></td>
+   <td><strong>Md. Raduan Islam Rian</strong></td>
    </tr>
    <tr>
   <td>
-  <strong>Roll</strong> : <strong>1907093</strong>
+  <strong>Roll</strong> : <strong>1907096</strong>
    </td>
    <td>
-   <strong>Roll</strong> : <strong>1907092</strong>
+   <strong>Roll</strong> : <strong>1907117</strong>
    </td>
   </tr>
    <tr>
    <td>
-   <strong>Github Profile</strong> : <a href="https://github.com/Irham1907093">Irham</a>
+   <strong>Github Profile</strong> : <a href="https://github.com/Irham1907093">Nihal</a>
    </td>
    <td>
-   <strong>Github Profile</strong> : <a href="https://github.com/joy07092">Joy</a>
+   <strong>Github Profile</strong> : <a href="https://github.com/joy07092">Rian</a>
    </td>
    </tr>
    </tbody>
