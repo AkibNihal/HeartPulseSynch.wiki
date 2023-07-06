@@ -21,7 +21,7 @@
   </tr>
    <tr>
    <td>
-   <strong>Github Profile</strong> : <a href="https://github.com/Irham1907093">Nihal</a>
+   <strong>Github Profile</strong> : <a href="https://github.com/AkibNihal">Nihal</a>
    </td>
    <td>
    <strong>Github Profile</strong> : <a href="https://github.com/ExpC0">Rian</a>
