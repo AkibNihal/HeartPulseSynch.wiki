@@ -36,5 +36,9 @@
 <li><a href="">Task Distribution</a></li>
 <li><a href="https://github.com/AkibNihal/HeartPulseSynch/tree/master/JavaDoc">Javadoc</a></li>
 
+# Overall App Video
+<li><a href="https://studio.youtube.com/video/eEvCLNWSY-E/edit">HeartPulseSync</a></li>
 
+# Testing Performance ( Unit Testing , UI Testing )
+<li><a href="">Task Distribution</a></li>
 
