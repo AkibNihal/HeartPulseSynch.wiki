@@ -30,10 +30,9 @@
    </tbody>
    </table>
 
-
 # Important Link
 
-<li><a href="https://github.com/joy07092/CardioSync/assets/126981963/8af09483-91fb-4a74-ac40-15acd6920d81">UML</a></li>
+<li><a href="https://github.com/AkibNihal/HeartPulseSynch/assets/108126338/120562e2-1544-4b77-8f7a-9ac7895d7bc3">UML</a></li>
 <li><a href="https://github.com/users/joy07092/projects/1">Task Distribution</a></li>
 <li><a href="https://github.com/AkibNihal/HeartPulseSynch/tree/master/JavaDoc">Javadoc</a></li>
 
